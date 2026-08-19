@@ -1,0 +1,6 @@
+{
+  "name": "Jogo da Velha",
+  "description": "Um jogo da velha minimalista e elegante com modos de jogo para dois jogadores e contra o computador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
